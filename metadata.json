@@ -16,7 +16,7 @@
         "EnabledByDefault": true,
         "Icon": "preferences-desktop-wallpaper",
         "Id": "org.kde.haenau.color",
-        "License": "LGPL-2.1",
+        "License": "LGPL-2.0-or-later",
         "Name": "Haenau Color",
         "Version": "1.0",
         "Website": "https://store.kde.org/p/haenau-color"

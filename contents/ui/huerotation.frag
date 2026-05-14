@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-FileCopyrightText: 2026 Janis Blechert <janis@blechert.at>
+
 #version 440
 
 layout(location = 0) in vec2 qt_TexCoord0;
