@@ -13,7 +13,7 @@ WallpaperItem {
     id: wallpaper
 
     //FIXME: Svg doesn't support relative paths
-    readonly property string wallpaperPath: String(Qt.resolvedUrl("wallpaper.svgz")).substring(7)
+    readonly property string wallpaperPath: String(Qt.resolvedUrl("patterns/" + (wallpaper.configuration.Pattern || "haenau") + ".svgz")).substring(7)
 
     KSvg.SvgItem {
         id: svgRoot

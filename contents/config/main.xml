@@ -10,6 +10,10 @@
       <label>Hue rotation offset (-1.0 to 1.0, mapped to -180° to 180°)</label>
       <default>0.0</default>
     </entry>
+    <entry name="Pattern" type="String">
+      <label>SVG pattern variant</label>
+      <default>haenau</default>
+    </entry>
   </group>
 
 </kcfg>

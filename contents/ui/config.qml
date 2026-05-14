@@ -18,7 +18,22 @@ Kirigami.FormLayout {
     property var configDialog
     property var wallpaperConfiguration
 
-    property real cfg_HueRotation
+    property real   cfg_HueRotation
+    property string cfg_Pattern
+
+    readonly property var patterns: [
+        { id: "haenau",     label: "Haenau (Original)" },
+        { id: "aurora",     label: "Aurora" },
+        { id: "mountains",  label: "Mountains" },
+        { id: "desert",     label: "Desert" },
+        { id: "forest",     label: "Forest" },
+        { id: "city",       label: "City" },
+        { id: "ocean",      label: "Ocean" },
+        { id: "nebula",     label: "Nebula" },
+        { id: "geometric",  label: "Geometric" },
+        { id: "minimal",    label: "Minimal" },
+        { id: "volcanic",   label: "Volcanic" },
+    ]
 
     // Twelve presets covering the full wheel at 30° intervals.
     readonly property var presets: [
@@ -55,6 +70,19 @@ Kirigami.FormLayout {
     // True when a preset is "close enough" to the current value to show as selected.
     function isSelected(v) {
         return Math.abs(cfg_HueRotation - v) < 0.01
+    }
+
+    QQC2.ComboBox {
+        Kirigami.FormData.label: i18nd("plasma_wallpaper_org.kde.haenau", "Pattern:")
+        model: root.patterns
+        textRole: "label"
+        currentIndex: {
+            for (let i = 0; i < root.patterns.length; i++) {
+                if (root.patterns[i].id === cfg_Pattern) return i
+            }
+            return 0
+        }
+        onActivated: cfg_Pattern = root.patterns[currentIndex].id
     }
 
     ColumnLayout {
