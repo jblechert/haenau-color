@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "mart@kde.org",
+                "Name": "Marco Martin"
+            },
+            {
+                "Email": "janis@blechert.at",
+                "Name": "Janis Blechert"
+            }
+        ],
+        "BugReportUrl": "",
+        "Description": "Haenau wallpaper with a real-time hue-rotation effect — pick any colour from the settings panel to recolour the layered SVG landscape on the fly. Based on the original Haenau wallpaper by Marco Martin. Colour feature developed with Cursor using Claude Sonnet 4.6.",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.kde.haenau.color",
+        "License": "LGPL-2.1",
+        "Name": "Haenau Color",
+        "Version": "1.0",
+        "Website": "https://store.kde.org/p/haenau-color"
+    }
+}
